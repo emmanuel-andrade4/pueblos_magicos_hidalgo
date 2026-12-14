@@ -52,30 +52,42 @@ Crie um repositório (pode ser público) e envie este projeto para ele. Ao envia
 (aba **Actions**). O primeiro job, **«Pruebas unitarias y de interfaz»**, roda os 17 testes.
 
 ### 2. Criar a chave de assinatura (uma vez só) — usando o Codespaces, no navegador
-> A chave prova que as atualizações são suas. **Nunca** coloque a chave ou as senhas no repositório.
+> A chave prova que as atualizações são suas. **Nunca** coloque a chave ou as senhas no repositório,
+> e **não tire print** do texto da chave nem da senha.
 
 1. No seu repositório: botão verde **Code → Codespaces → Create codespace on main** (o plano gratuito é suficiente).
-2. No terminal que abrir, rode (troque `SUA_SENHA_FORTE` por uma senha sua, **sem espaços**, e use a **mesma** nas duas perguntas):
+2. No terminal (parte de baixo da tela), cole um comando de cada vez.
+
+**a) Criar a chave** — a senha é criada automaticamente; **anote a senha que aparecer** num lugar seguro:
 
 ```bash
-keytool -genkeypair -v -keystore /tmp/release.jks -alias pueblos -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=Pueblos Magicos de Hidalgo"
+SENHA=$(openssl rand -hex 16) && keytool -genkeypair -keystore /tmp/release.jks -alias pueblos -keyalg RSA -keysize 4096 -validity 10000 -storepass "$SENHA" -keypass "$SENHA" -dname "CN=Pueblos Magicos de Hidalgo" -noprompt && echo "SUA SENHA: $SENHA"
 ```
 
-3. Transforme a chave em texto (base64) para guardar no GitHub:
+**b) Abrir a chave em formato de texto (base64) no editor** — depois aperte **Ctrl+A** e **Ctrl+C** para copiar
+(isso é o valor do secret `KEYSTORE_BASE64`, passo 3):
 
 ```bash
-base64 -w 0 /tmp/release.jks > /tmp/release.b64 && echo "pronto"
+base64 -w 0 /tmp/release.jks > /tmp/release.b64 && code /tmp/release.b64
 ```
 
-4. Rode o comando abaixo e copie **todo** o texto que aparecer (é uma linha enorme):
+**c) Colocar a chave na pasta do projeto para baixar** (o `.gitignore` impede que ela vá para o GitHub):
 
 ```bash
-cat /tmp/release.b64
+cp /tmp/release.jks ./release.jks
 ```
 
-5. **Baixe uma cópia da chave** para guardar (Google Drive pessoal, pendrive): no Codespace, rode `cp /tmp/release.jks ~/release.jks`, clique com o botão direito em `release.jks` no painel de arquivos → **Download**. Depois apague: `rm ~/release.jks /tmp/release.jks /tmp/release.b64`.
-   (`*.jks` já está no `.gitignore`, mas não faça commit dele de jeito nenhum.)
-6. Exclua o Codespace (github.com/codespaces → … → Delete).
+No **Explorador** (lado esquerdo), clique com o botão direito em `release.jks` → **Download**.
+Guarde em dois lugares (ex.: Google Drive pessoal e pendrive).
+
+**d) Apagar as cópias do Codespace** (depois de baixar e de criar os secrets):
+
+```bash
+rm ./release.jks /tmp/release.jks /tmp/release.b64
+```
+
+> Dica: quando um programa pede senha no terminal, **nada aparece enquanto você digita** — é normal.
+> Os comandos acima evitam isso porque não pedem senha.
 
 > **Se perder a chave ou a senha, você não consegue mais atualizar o app nas lojas.** Guarde em dois lugares.
 
@@ -84,8 +96,8 @@ No repositório: **Settings → Secrets and variables → Actions → New reposi
 
 | Nome | Valor |
 |---|---|
-| `KEYSTORE_BASE64` | o texto enorme do `cat /tmp/release.b64` |
-| `KEYSTORE_PASSWORD` | sua senha |
+| `KEYSTORE_BASE64` | o texto copiado no passo 2b |
+| `KEYSTORE_PASSWORD` | a senha mostrada no passo 2a |
 | `KEY_ALIAS` | `pueblos` |
 | `KEY_PASSWORD` | a mesma senha |
 
