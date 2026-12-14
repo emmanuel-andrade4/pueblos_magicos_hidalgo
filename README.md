@@ -118,11 +118,11 @@ Se o job de release falhar com «Falta el secret KEYSTORE_BASE64», revise o pas
 
 ### 6. Publicar nas lojas
 Siga [`docs/PUBLICAR.md`](docs/PUBLICAR.md) e use os textos de [`docs/FICHA_TIENDA.md`](docs/FICHA_TIENDA.md).
-**Atenção:** o Aptoide Connect cobra 69 USD/ano para apps que não estão no Google Play — leia o aviso no início do guia.
+**Só canais gratuitos:** Uptodown (grátis, confirmado), APKPure (só se não pedir pagamento; não consegui confirmar) e GitHub Releases (grátis). O Aptoide foi **descartado** porque cobra 69 USD/ano para apps que não estão no Google Play.
 
 ### 7. Lançar uma atualização no futuro
 Em `app/build.gradle.kts`, aumente `versionCode` (ex.: 2) e `versionName` (ex.: «1.0.1»), faça commit, baixe o novo APK
-e envie o **mesmo** arquivo às três lojas. A chave tem que ser a mesma.
+e envie o **mesmo** arquivo a todos os canais. A chave tem que ser a mesma.
 
 ---
 

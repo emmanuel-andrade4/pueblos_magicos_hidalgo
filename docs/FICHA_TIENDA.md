@@ -1,6 +1,6 @@
 # Ficha para las tiendas (copiar y pegar)
 
-Usa **exactamente lo mismo** en Uptodown, Aptoide y APKPure.
+Usa **exactamente lo mismo** en Uptodown, APKPure y GitHub Releases.
 
 | Campo | Valor |
 |---|---|
@@ -12,7 +12,7 @@ Usa **exactamente lo mismo** en Uptodown, Aptoide y APKPure.
 | Idioma | Español (México) |
 | Política de privacidad | `https://TU-USUARIO.github.io/TU-REPOSITORIO/privacidad.html` |
 | Clasificación de edad | Declara con honestidad: **contiene referencias al alcohol (pulque)**, sin venta de alcohol, sin violencia, sin datos personales. Deja que el cuestionario de cada tienda calcule la edad. |
-| Correo de contacto | El tuyo (el mismo en las tres tiendas) |
+| Correo de contacto | El tuyo (el mismo en todos los canales) |
 
 ## Descripción corta (máx. 80 caracteres)
 
@@ -50,7 +50,7 @@ Primera versión: los 9 Pueblos Mágicos de Hidalgo, búsqueda, favoritos y tema
 
 | Archivo | Uso |
 |---|---|
-| `icono_512.png` | Ícono 512×512 (Aptoide / APKPure) |
+| `icono_512.png` | Ícono 512×512 (APKPure) |
 | `icono_200.png` | Ícono 200×200 (Uptodown) |
 | `capturas/01_lista.png` | Captura 1: lista de pueblos |
 | `capturas/05_busqueda.png` | Captura 2: búsqueda |

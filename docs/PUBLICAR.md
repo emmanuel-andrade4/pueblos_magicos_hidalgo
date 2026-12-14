@@ -1,23 +1,32 @@
-# Publicar el APK en Uptodown, Aptoide y APKPure
+# Publicar el APK gratis: Uptodown, APKPure y GitHub Releases
 
 Revisado el **14/12/2026**. Las tiendas cambian sus reglas: antes de enviar, confirma en cada consola.
 
 ## ⚠️ Lee esto primero (dos noticias importantes)
 
-1. **Aptoide Connect NO es gratis para este app.** Su propia documentación dice que, para apps que
-   **no están en Google Play**, la revisión solo ocurre con una **suscripción de 69 USD/69 EUR al año**
-   (reembolsable en 30 días si la app no se publica). Solo es gratis si la app ya está gratis en Google Play
-   (Aptoide la copia automáticamente) — y publicar en Google Play cuesta 25 USD una vez.
+**Regla de este proyecto: solo canales que no cobran.** Por eso se usan:
+
+| Canal | ¿Gratis? | Estado |
+|---|---|---|
+| Uptodown | ✅ Sí, confirmado en su consola | Usar |
+| APKPure | ❓ No pude confirmarlo (su sitio bloqueó el acceso automático) | Usar **solo si** al crear la cuenta no pide pago |
+| GitHub Releases | ✅ Sí (repositorio público) | Usar — ya está automatizado |
+| ~~Aptoide Connect~~ | ❌ No: 69 USD/69 EUR al año para apps que no están en Google Play | **Descartado** |
+
+1. **Por qué se descartó Aptoide.** Su documentación dice que, para apps que **no están en Google Play**,
+   la revisión solo ocurre con una **suscripción de 69 USD/69 EUR al año**. Solo sería gratis si la app ya
+   estuviera en Google Play, y publicar en Google Play cuesta 25 USD una vez. Ninguna de las dos opciones es gratis.
    Fuentes: https://docs.connect.aptoide.com/docs/app-submission-faqs y https://docs.connect.aptoide.com/docs/subscription
 2. **Verificación de desarrolladores de Google.** Según la documentación de Aptoide, desde el 30/09/2026 Google
    bloquea en Brasil, Indonesia, Singapur y Tailandia la instalación de apps de desarrolladores no verificados
    desde varias tiendas, y en **2027** lo extenderá «globalmente» (México incluido; sin fecha publicada).
    Para un estudiante existe la cuenta **Limited Distribution, gratis pero limitada a 20 dispositivos**;
-   la distribución pública (Full Distribution) cuesta **25 USD una vez**.
+   la distribución pública (Full Distribution) cuesta **25 USD una vez**. Ninguna de las páginas de
+   Uptodown que pude leer la pide para subir la app: no pagues nada.
    Fuente: https://docs.connect.aptoide.com/docs/android-developer-verification (es un resumen de Aptoide; la regla oficial es de Google).
    Hoy (diciembre 2026) en México todavía se puede instalar normalmente.
 
-## Regla de oro: lo mismo en las tres tiendas
+## Regla de oro: lo mismo en todos los canales
 
 | Qué | Valor |
 |---|---|
@@ -48,7 +57,7 @@ Si pierdes la llave **no podrás publicar actualizaciones**: guarda `release.jks
 
 **Pasos:**
 1. Entra a https://www.uptodown.dev e inicia sesión (ofrece inicio con Google).
-2. Completa tu perfil de autor (nombre del autor = el mismo en las tres tiendas).
+2. Completa tu perfil de autor (nombre del autor = el mismo en todos los canales).
 3. Agrega una app nueva para Android y sube el APK.
 4. Llena: nombre, descripción corta y larga (de `FICHA_TIENDA.md`), categoría, clasificación de edad, URL de privacidad.
 5. Sube `icono_200.png`, las 5 capturas y una imagen destacada de 1024×500.
@@ -65,40 +74,7 @@ Si pierdes la llave **no podrás publicar actualizaciones**: guarda `release.jks
 
 ---
 
-## 2. Aptoide — Aptoide Connect
-
-**Gratis:** **no** para este caso (ver arriba: 69 USD/año). Si decides pagar, estos son los pasos.
-
-**Qué pude confirmar** (https://docs.connect.aptoide.com, 14/12/2026):
-- Acepta **.apk firmado** (hasta 4 GB). **No** acepta .aab, .apks ni archivos comprimidos.
-- Siempre hay que **probar la propiedad** de la app. Si no está en Google Play, se llena una «Application Ownership Request» (también necesita la suscripción activa).
-- Cada versión nueva debe tener **versionCode mayor** y la **misma firma**.
-- Pide países y canales de distribución, información de la app y un formulario de cumplimiento (anexo de la política de distribución).
-- No acepta apps de pago (la tuya es gratis: está bien).
-- Revisión manual de **7 a 10 días hábiles**.
-
-**Qué NO pude confirmar:** tamaños exactos de ícono y capturas (las páginas «App Information» y «Localized Assets» no cargaron), y requisitos de targetSdk.
-
-**Pasos:**
-1. Crea cuenta en https://connect.aptoide.com (botón *Join Now*).
-2. Engrane ⚙️ → **Subscription** → paga (solo si decidiste hacerlo).
-3. **Add App** → Android → «¿Está en Google Play?» **No** → escribe `com.pueblosmagicoshidalgo.guia`.
-4. Llena la solicitud de propiedad, sube el APK, elige países/canales, llena textos e imágenes (`icono_512.png` y capturas).
-5. Pulsa **Submit**.
-
-**Checklist Aptoide**
-- [ ] Decidido si pagar o no la suscripción (69 USD/año)
-- [ ] Cuenta creada y suscripción activa
-- [ ] Solicitud de propiedad enviada
-- [ ] Mismo APK subido
-- [ ] Textos, ícono 512 y capturas
-- [ ] Formulario de cumplimiento llenado
-- [ ] Enviado
-- [ ] **Comprobante:** captura de la pantalla de la app con estado de revisión + factura de la suscripción + correo de Aptoide, en `comprobantes/aptoide/`
-
----
-
-## 3. APKPure — Developer Console
+## 2. APKPure — Developer Console
 
 **Qué pude confirmar:** **nada.** El sitio `developer.apkpure.com` respondió **403 (acceso bloqueado al tráfico automático)**,
 así que no pude leer sus reglas actuales. Todo lo siguiente debe confirmarse en la consola.
@@ -110,8 +86,11 @@ así que no pude leer sus reglas actuales. Todo lo siguiente debe confirmarse en
 4. Llena textos de `FICHA_TIENDA.md`, sube `icono_512.png`, capturas y URL de privacidad.
 5. Envía y espera la revisión.
 
+**Si en algún paso te pide pago, tarjeta o suscripción: detente y no publiques en APKPure.** Anota en tu entrega
+«APKPure descartado: pedía pago» con una captura de la pantalla de cobro como comprobante.
+
 **Checklist APKPure**
-- [ ] Confirmé en la consola si es gratis
+- [ ] Confirmé en la consola que es gratis (si no lo es: captura y descartado)
 - [ ] Confirmé formatos, tamaños de imágenes y verificación de propiedad
 - [ ] Cuenta creada
 - [ ] Mismo APK subido
@@ -121,10 +100,29 @@ así que no pude leer sus reglas actuales. Todo lo siguiente debe confirmarse en
 
 ---
 
+## 3. GitHub Releases (gratis, ya automatizado)
+
+**Gratis:** sí, en un repositorio público. Es la descarga «oficial» del propio proyecto y sirve como respaldo
+si una tienda tarda o rechaza la app.
+
+**Pasos:**
+1. En el repositorio, abre **Releases → Draft a new release**.
+2. **Choose a tag** → escribe `v1.0.0` → *Create new tag*.
+3. Título `v1.0.0` y pulsa **Publish release**.
+4. El workflow corre solo y adjunta el APK, `SHA256SUMS.txt` y `firma.txt` (unos 5 minutos).
+   Es la misma llave y la misma versión que subes a las tiendas.
+
+**Checklist GitHub Releases**
+- [ ] Release `v1.0.0` publicado
+- [ ] El APK aparece en *Assets*
+- [ ] **Comprobante:** enlace público del release + captura de la página
+
+---
+
 ## Comprobantes de envío (para tu entrega)
 
 Crea una carpeta `comprobantes/` **fuera** del repositorio o en un repositorio privado, con:
 1. Captura de cada consola mostrando la app y su estado (en revisión / publicada) con la fecha.
 2. Correos de confirmación de cada tienda (impresos a PDF).
-3. `SHA256SUMS.txt` y `firma.txt` del APK enviado, para demostrar que fue el mismo archivo en las tres.
+3. `SHA256SUMS.txt` y `firma.txt` del APK enviado, para demostrar que fue el mismo archivo en todos los canales.
 4. Cuando se publique: el enlace público de la app en cada tienda.
