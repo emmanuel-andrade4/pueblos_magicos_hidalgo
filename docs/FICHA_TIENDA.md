@@ -10,7 +10,7 @@ Usa **exactamente lo mismo** en Uptodown, APKPure y GitHub Releases.
 | Categoría | Viajes y guías (Travel & Local) |
 | Precio | Gratis, sin anuncios, sin compras dentro de la app |
 | Idioma | Español (México) |
-| Política de privacidad | `https://TU-USUARIO.github.io/TU-REPOSITORIO/privacidad.html` |
+| Política de privacidad | https://emmanuel-andrade4.github.io/pueblos_magicos_hidalgo/privacidad.html |
 | Clasificación de edad | Declara con honestidad: **contiene referencias al alcohol (pulque)**, sin venta de alcohol, sin violencia, sin datos personales. Deja que el cuestionario de cada tienda calcule la edad. |
 | Correo de contacto | El tuyo (el mismo en todos los canales) |
 
