@@ -48,7 +48,7 @@ jobs:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
         run: |
           if [ -z "$KEYSTORE_BASE64" ]; then
-            echo "::error::Falta el secret KEYSTORE_BASE64. Lee la sección 'Firmar el APK' del README."
+            echo "::error::Falta el secret KEYSTORE_BASE64. Veja o README, passos 2 e 3 (criar a chave e cadastrar os secrets)."
             exit 1
           fi
           echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.jks"
