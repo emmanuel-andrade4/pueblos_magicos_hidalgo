@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "442376931c176e2ec8e35016070f3882",
+    "entities": [
+      {
+        "tableName": "pueblos",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `nombre` TEXT NOT NULL, `anio_nombramiento` TEXT, `historia` TEXT NOT NULL, `atracciones` TEXT NOT NULL, `haciendas_pulque` TEXT, `fuentes` TEXT NOT NULL, `color_ilustracion` INTEGER NOT NULL, `es_favorito` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nombre",
+            "columnName": "nombre",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "anioNombramiento",
+            "columnName": "anio_nombramiento",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "historia",
+            "columnName": "historia",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "atracciones",
+            "columnName": "atracciones",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "haciendasPulque",
+            "columnName": "haciendas_pulque",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "fuentes",
+            "columnName": "fuentes",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "colorIlustracion",
+            "columnName": "color_ilustracion",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "esFavorito",
+            "columnName": "es_favorito",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '442376931c176e2ec8e35016070f3882')"
+    ]
+  }
+}
