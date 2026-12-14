@@ -58,5 +58,6 @@ Primera versión: los 9 Pueblos Mágicos de Hidalgo, búsqueda, favoritos y tema
 | `capturas/03_lista_oscuro.png` | Captura 4: tema oscuro |
 | `capturas/04_acerca.png` | Captura 5: Acerca de y consumo responsable |
 
-Las capturas miden 1233×2673 px (vertical). Se generan con `./gradlew testDebugUnitTest -Pcapturas`.
+Las capturas miden 1233×2673 px (vertical).
+Para **APKPure** (proporción máxima 2:1 y PNG sin transparencia) usa `tiendas/capturas_apkpure/`: 1080×2160 px, RGB, la misma pantalla completa con bordes laterales del color de fondo. Se generan con `./gradlew testDebugUnitTest -Pcapturas`.
 Uptodown pide además una **imagen destacada de 1024×500**: es `tiendas/destacada_1024x500.png` (hecha con el ícono, los colores y capturas reales del app; sin fotos de terceros).
