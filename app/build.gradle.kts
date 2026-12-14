@@ -53,6 +53,12 @@ android {
     }
     testOptions {
         unitTests.isIncludeAndroidResources = true
+        // Opcional: permite usar otro espejo de Maven para Robolectric (-ProbolectricRepoUrl=...).
+        unitTests.all { prueba ->
+            (project.findProperty("robolectricRepoUrl") as String?)?.let {
+                prueba.systemProperty("robolectric.dependency.repo.url", it)
+            }
+        }
     }
     // Las tiendas fuera de Google Play no deben recibir el bloque de dependencias cifrado.
     dependenciesInfo {
