@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+# Nunca subir llaves de firma / Never commit signing keys
+*.jks
+*.keystore
+keystore.properties
+*.b64
