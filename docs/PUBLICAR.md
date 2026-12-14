@@ -9,7 +9,7 @@ Revisado el **14/12/2026**. Las tiendas cambian sus reglas: antes de enviar, con
 | Canal | ¿Gratis? | Estado |
 |---|---|---|
 | Uptodown | ✅ Sí, confirmado en su consola | Usar |
-| APKPure | ❓ No pude confirmarlo (su sitio bloqueó el acceso automático) | Usar **solo si** al crear la cuenta no pide pago |
+| APKPure | ✅ Sí: no pidió pago hasta el envío (14/12/2026) | Usar |
 | GitHub Releases | ✅ Sí (repositorio público) | Usar — ya está automatizado |
 | ~~Aptoide Connect~~ | ❌ No: 69 USD/69 EUR al año para apps que no están en Google Play | **Descartado** |
 
@@ -76,10 +76,22 @@ Si pierdes la llave **no podrás publicar actualizaciones**: guarda `release.jks
 
 ## 2. APKPure — Developer Console
 
-**Qué pude confirmar:** **nada.** El sitio `developer.apkpure.com` respondió **403 (acceso bloqueado al tráfico automático)**,
-así que no pude leer sus reglas actuales. Todo lo siguiente debe confirmarse en la consola.
+**Gratis:** sí hasta el envío (14/12/2026): crear cuenta, agregar la app, subir el APK y llenar la ficha no pidió pago.
 
-**Pasos generales (sin confirmar):**
+**Qué pude confirmar** (pantallas de la consola vistas al enviar, 14/12/2026):
+- Ícono **512×512, PNG de 32 bits con alfa**, máximo 1024 KB → `tiendas/icono_512.png`.
+- Capturas: mínimo 2, JPEG o **PNG de 24 bits sin alfa**, lados entre 320 y 3840 px, el lado mayor no más del doble del menor → `tiendas/capturas_apkpure/` (1080×2160).
+- Imagen destacada **1024×500**, JPEG o PNG de 24 bits sin alfa → `tiendas/destacada_1024x500.png`.
+- Campos: tipo, categoría, clasificación de contenido, URL de privacidad, título, descripción corta (máx. 80), descripción, «What's new».
+- Cada APK lo revisa a mano el equipo de APKPure antes de publicarse.
+- La consola muestra «Android developer verification status». Según el artículo de APKPure
+  https://apkpure.com/news/android-play-store-verification (14/10/2026), **«Not Verified» no impide subir ni publicar**;
+  la verificación se hace con Google, no en APKPure. Hay una opción gratuita para estudiantes (*limited distribution*,
+  sin documento, máximo 20 dispositivos). Sin verificación, la instalación puede bloquearse en dispositivos certificados
+  de Brasil, Indonesia, Singapur y Tailandia (desde 30/09/2026) y en el resto del mundo desde 2027.
+  (El artículo fue leído por el estudiante y pegado aquí; el sitio bloquea la lectura automática.)
+
+**Pasos (como se hicieron):**
 1. Entra a https://developer.apkpure.com y crea una cuenta.
 2. Busca la opción para enviar/subir una app nueva y sube el **mismo** APK.
 3. Si te piden probar que eres el dueño, usa la huella SHA-256 de `firma.txt`.
