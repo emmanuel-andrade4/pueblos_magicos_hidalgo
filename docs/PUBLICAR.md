@@ -4,14 +4,18 @@ Revisado el **14/12/2026**. Las tiendas cambian sus reglas: antes de enviar, con
 
 ## ⚠️ Lee esto primero (dos noticias importantes)
 
-**Regla de este proyecto: solo canales que no cobran.** Por eso se usan:
+**Regla de este proyecto: solo canales que no cobran.**
+
+### Estado final (14/12/2026)
 
 | Canal | ¿Gratis? | Estado |
 |---|---|---|
-| Uptodown | ✅ Sí, confirmado en su consola | Usar |
-| APKPure | ✅ Sí: no pidió pago hasta el envío (14/12/2026) | Usar |
-| GitHub Releases | ✅ Sí (repositorio público) | Usar — ya está automatizado |
+| GitHub Releases | ✅ Sí (repositorio público) | ✅ **Publicado**: https://github.com/emmanuel-andrade4/pueblos_magicos_hidalgo/releases/tag/v1.0.0 |
+| Uptodown | ✅ Sí, confirmado en su consola | ⏳ **Enviado a revisión** el 14/12/2026 |
+| APKPure | ✅ No pidió pago | ⚠️ **No publicado**: app creada y APK verificado, pero la consola no permitió guardar la ficha ni publicar (botones desactivados en Opera y en Edge). Queda como «Unpublished». Se decidió no continuar. |
 | ~~Aptoide Connect~~ | ❌ No: 69 USD/69 EUR al año para apps que no están en Google Play | **Descartado** |
+
+Se decidió mantener **dos canales**: GitHub Releases y Uptodown, con el mismo APK, paquete, versión y llave.
 
 1. **Por qué se descartó Aptoide.** Su documentación dice que, para apps que **no están en Google Play**,
    la revisión solo ocurre con una **suscripción de 69 USD/69 EUR al año**. Solo sería gratis si la app ya

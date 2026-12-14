@@ -118,7 +118,7 @@ Se o job de release falhar com «Falta el secret KEYSTORE_BASE64», revise o pas
 
 ### 6. Publicar nas lojas
 Siga [`docs/PUBLICAR.md`](docs/PUBLICAR.md) e use os textos de [`docs/FICHA_TIENDA.md`](docs/FICHA_TIENDA.md).
-**Só canais gratuitos:** Uptodown (grátis, confirmado), APKPure (só se não pedir pagamento; não consegui confirmar) e GitHub Releases (grátis). O Aptoide foi **descartado** porque cobra 69 USD/ano para apps que não estão no Google Play.
+**Canais usados (só gratuitos):** GitHub Releases (publicado) e Uptodown (em revisão). O APKPure foi tentado, mas o console não deixou salvar nem publicar; o Aptoide foi **descartado** porque cobra 69 USD/ano. Detalhes em `docs/PUBLICAR.md`.
 
 ### 7. Lançar uma atualização no futuro
 Em `app/build.gradle.kts`, aumente `versionCode` (ex.: 2) e `versionName` (ex.: «1.0.1»), faça commit, baixe o novo APK
