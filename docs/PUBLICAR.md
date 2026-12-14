@@ -111,6 +111,7 @@ si una tienda tarda o rechaza la app.
 3. Título `v1.0.0` y pulsa **Publish release**.
 4. El workflow corre solo y adjunta el APK, `SHA256SUMS.txt` y `firma.txt` (unos 5 minutos).
    Es la misma llave y la misma versión que subes a las tiendas.
+   Si el APK no aparece: **Actions → Run workflow**, escribe la etiqueta (`v1.0.0`) en el campo «etiqueta» y ejecútalo.
 
 **Checklist GitHub Releases**
 - [ ] Release `v1.0.0` publicado

@@ -107,7 +107,7 @@ No repositório: **Settings → Secrets and variables → Actions → New reposi
    - `pueblos-magicos-hidalgo-v1.0.0.apk` — o arquivo para as lojas
    - `SHA256SUMS.txt` — a «impressão digital» do arquivo
    - `firma.txt` — os dados do certificado (inclui a SHA-256 da sua chave)
-3. (Opcional) Para gerar um **Release** com o APK anexado: crie uma tag `v1.0.0` (aba **Releases → Draft a new release → Choose a tag → v1.0.0 → Publish**). O workflow roda de novo e anexa os arquivos.
+3. (Opcional) Para gerar um **Release** com o APK anexado: crie uma tag `v1.0.0` (aba **Releases → Draft a new release → Choose a tag → v1.0.0 → Publish**). O workflow roda de novo e anexa os arquivos. Se o APK não aparecer no release, use **Actions → Run workflow**, escreva a tag (ex.: `v1.0.0`) no campo «etiqueta» e rode.
 
 Se o job de release falhar com «Falta el secret KEYSTORE_BASE64», revise o passo 3.
 

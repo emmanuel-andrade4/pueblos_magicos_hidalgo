@@ -6,6 +6,11 @@ on:
     tags: [ 'v*' ]
   pull_request:
   workflow_dispatch:
+    inputs:
+      etiqueta:
+        description: 'Opcional: etiqueta de un release que ya existe (ej. v1.0.0) para adjuntarle el APK'
+        required: false
+        default: ''
 
 permissions:
   contents: write   # necesario solo para crear el "Release" cuando subes una etiqueta v*
@@ -16,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ inputs.etiqueta || github.ref }}
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -37,6 +44,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ inputs.etiqueta || github.ref }}
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -80,8 +89,15 @@ jobs:
           name: apk-release-firmado
           path: salida/
 
-      - name: Crear Release en GitHub (solo con etiqueta v*)
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Adjuntar el APK al Release (etiqueta v* o etiqueta indicada a mano)
+        if: startsWith(github.ref, 'refs/tags/v') || inputs.etiqueta != ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "${GITHUB_REF_NAME}" salida/* --title "${GITHUB_REF_NAME}" --notes "APK firmado generado por GitHub Actions."
+          ETIQUETA: ${{ inputs.etiqueta || github.ref_name }}
+        run: |
+          # Si el Release ya existe (creado desde la web), solo se adjuntan los archivos.
+          if gh release view "$ETIQUETA" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release upload "$ETIQUETA" salida/* --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$ETIQUETA" salida/* --title "$ETIQUETA" --notes "APK firmado generado por GitHub Actions." --repo "$GITHUB_REPOSITORY"
+          fi
