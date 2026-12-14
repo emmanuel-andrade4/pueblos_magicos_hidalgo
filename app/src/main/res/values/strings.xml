@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pueblos Mágicos de Hidalgo</string>
+    <string name="buscar">Buscar pueblo</string>
+    <string name="borrar_busqueda">Borrar búsqueda</string>
+    <string name="solo_favoritos">Solo favoritos</string>
+    <string name="sin_resultados">No encontramos ningún pueblo con ese nombre.</string>
+    <string name="sin_favoritos">Todavía no tienes favoritos. Toca el corazón de un pueblo para guardarlo.</string>
+    <string name="pueblo_magico">Pueblo Mágico</string>
+    <string name="pueblo_magico_desde">Pueblo Mágico desde %1$s</string>
+    <string name="agregar_favorito">Agregar a favoritos</string>
+    <string name="quitar_favorito">Quitar de favoritos</string>
+    <string name="ilustracion_de">Ilustración de %1$s</string>
+    <string name="nota_ilustracion">Ilustración propia y simplificada, no es una foto del lugar.</string>
+    <string name="historia">Historia</string>
+    <string name="atracciones">Qué conocer</string>
+    <string name="haciendas_pulque">Haciendas y pulque</string>
+    <string name="sin_dato_pulque">No encontramos una fuente confiable sobre haciendas o pulque en este pueblo, así que preferimos no publicar nada.</string>
+    <string name="aviso_corto_alcohol">El pulque es una bebida alcohólica: solo para mayores de 18 años. Consúmelo con moderación.</string>
+    <string name="fuentes">Fuentes</string>
+    <string name="licencia_textos">Textos resumidos de Wikipedia en español (licencia CC BY-SA 4.0) y de las fuentes indicadas. Verifica horarios y precios antes de viajar.</string>
+    <string name="no_encontrado">No encontramos este pueblo.</string>
+    <string name="detalle">Detalle</string>
+    <string name="acerca">Acerca de</string>
+    <string name="regresar">Regresar</string>
+    <string name="tema_sistema">Tema: automático. Toca para cambiar a claro</string>
+    <string name="tema_claro">Tema: claro. Toca para cambiar a oscuro</string>
+    <string name="tema_oscuro">Tema: oscuro. Toca para cambiar a automático</string>
+    <string name="version">Versión %1$s</string>
+    <string name="acerca_descripcion">Guía sencilla, gratuita y sin conexión de los Pueblos Mágicos del estado de Hidalgo, México. Proyecto escolar hecho con Kotlin y Jetpack Compose.</string>
+    <string name="consumo_responsable_titulo">Consumo responsable</string>
+    <string name="consumo_responsable_texto">Esta app menciona el pulque y las pulquerías como parte de la cultura de Hidalgo. El pulque contiene alcohol. Su venta y consumo están permitidos solo a personas mayores de 18 años. Si bebes, no manejes. Evita el consumo excesivo y, si estás embarazada, no consumas alcohol. Esta app no vende ni promueve la venta de bebidas alcohólicas.</string>
+    <string name="creditos">Créditos</string>
+    <string name="creditos_texto">Contenido: resúmenes propios basados en Wikipedia en español (CC BY-SA 4.0) y en las fuentes listadas en cada pueblo; los enlaces aparecen en la sección Fuentes. Ilustraciones e ícono: dibujos propios hechos en código. Íconos de la interfaz: Material Symbols de Google (licencia Apache 2.0).</string>
+    <string name="privacidad">Privacidad</string>
+    <string name="privacidad_texto">La app no pide cuenta, no usa internet, no tiene anuncios y no recopila datos personales. Tus favoritos y el tema elegido se guardan solo en tu teléfono.</string>
+    <string name="descargo">La información puede cambiar. Antes de viajar, confirma horarios, precios y accesos con fuentes oficiales. Esta app no es oficial ni está afiliada al gobierno.</string>
+</resources>
