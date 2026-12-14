@@ -58,6 +58,10 @@ android {
             (project.findProperty("robolectricRepoUrl") as String?)?.let {
                 prueba.systemProperty("robolectric.dependency.repo.url", it)
             }
+            // ./gradlew testDebugUnitTest -Pcapturas  -> genera capturas para las tiendas en app/build/capturas
+            if (project.hasProperty("capturas")) {
+                prueba.systemProperty("capturas.dir", layout.buildDirectory.dir("capturas").get().asFile.absolutePath)
+            }
         }
     }
     // Las tiendas fuera de Google Play no deben recibir el bloque de dependencias cifrado.

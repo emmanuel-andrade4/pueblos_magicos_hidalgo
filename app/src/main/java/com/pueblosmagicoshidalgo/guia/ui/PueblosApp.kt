@@ -20,6 +20,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavType
@@ -61,9 +62,11 @@ fun PueblosApp(
                                 when (rutaActual) {
                                     Destinos.ACERCA -> R.string.acerca
                                     Destinos.DETALLE -> R.string.detalle
-                                    else -> R.string.app_name
+                                    else -> R.string.titulo_corto
                                 },
                             ),
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
                         )
                     },
                     navigationIcon = {
