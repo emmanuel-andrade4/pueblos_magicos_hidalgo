@@ -44,3 +44,6 @@ y la URL de su fuente aparece en la sección «Fuentes» de cada pueblo dentro d
 Los resúmenes se basan en artículos de Wikipedia en español, publicados bajo
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Por eso el app da crédito a Wikipedia
 y enlaza cada artículo. Si copias textos literales de Wikipedia, tu texto también debe quedar bajo CC BY-SA 4.0.
+
+> O **código** do app está sob a licença MIT (arquivo `LICENSE`). A licença MIT **não** se aplica aos textos
+> baseados na Wikipedia: esses continuam sob CC BY-SA 4.0, com crédito à Wikipedia.
